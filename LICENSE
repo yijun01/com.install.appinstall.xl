@@ -1,91 +1,72 @@
 Required Notice: Copyright (c) 2026 yijun01 (https://github.com/yijun01/com.install.appinstall.xl)
 
 ================================================================================
-中文限制总结（仅供快速理解，不具法律效力；以英文条款为准）
+中文简要说明（仅作参考，无法律效力，以英文正文为准）
+================================================================================
+1. 禁止商业使用。售卖、付费服务、用来直接或间接盈利都不允许，商业使用需要版权方书面授权。
+2. 个人学习、爱好、公益、教育、公立科研、政府机构等非商业场景可以正常使用。
+3. 如果你修改并对外发布/分发本软件：必须使用完全相同的这份协议，公开修改后的源代码，不能闭源收费。
+4. 仅自己本地修改、不对外发布，不需要公开源码。
+5. 分发时必须附带本许可证和版权声明。
+6. 首次收到书面违规通知，32 天内整改合规可保留许可；逾期则许可失效。
+7. 软件无担保，版权方不承担相关损害责任。
+
+================================================================================
+This is a modified version of PolyForm Noncommercial License 1.0.0,
+with an additional copyleft share-alike obligation.
+The original standard license text is available at:
+https://polyformproject.org/licenses/noncommercial/1.0.0
 ================================================================================
 
-本项目采用 PolyForm Noncommercial Copyleft License 1.0.0，核心限制如下：
-
-1. 禁止任何商业用途。不得将本软件用于商业优势或金钱补偿，包括但不限于：销售、许可或分发本软件作为商业产品或服务的一部分；使用本软件提供商业服务（含 SaaS、PaaS、IaaS）；以任何直接或间接产生收入的方式使用本软件。商业用途需要另行获得版权持有人的书面授权。
-
-2. 修改后必须开源。如果你制作或分发本软件的副本或修改版，必须以与本许可证相同的条款向接收者授权，并且必须提供你所做任何修改的源代码。
-
-3. 商业用途被独立禁止；Copyleft 另要求分发修改版时以相同许可证开源。闭源收费分发同时违反这两项条件，因此不被允许。商业用途被禁止，并不依赖于 Copyleft 条款；Copyleft 的开源义务，也不依赖于是否收费。两者并列。
-
-4. 分发时必须保留声明。任何从你处获得本软件副本的人，必须同时获得本许可证条款（或官方链接）以及上方 Required Notice 版权行。
-
-完整条款如下。
-================================================================================
-
-
-# PolyForm Noncommercial Copyleft License 1.0.0
-
-https://polyformproject.org/licenses/noncommercial-copyleft/1.0.0/
+# PolyForm Noncommercial License 1.0.0 with Copyleft Share-Alike Term
 
 ## Acceptance
-
 In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
 
 ## Copyright License
-
 The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose. However, you may only distribute the software according to the Distribution License and make changes or new works based on the software according to the Changes and New Works License.
 
 ## Distribution License
-
 The licensor grants you an additional copyright license to distribute copies of the software. Your license to distribute covers distributing the software with changes and new works permitted by the Changes and New Works License.
 
 ## Changes and New Works License
-
 The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
 
 ## Notices
+You must ensure that everyone who gets a copy of any part of the software from you also gets a copy of these terms or a link to this license file, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.
 
-You must ensure that everyone who gets a copy of any part of the software from you also gets a copy of these terms or a link to https://polyformproject.org/licenses/noncommercial-copyleft/1.0.0/, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software. For example:
-
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
-
-## Copyleft
-
-With respect to any copies or modifications of the software that you make or distribute, you must license them to recipients under the same terms as this license. You must make available the source code of any modifications you make.
+## Copyleft Share-Alike
+If you distribute copies or modified versions of the software, you must license those distributed copies and modifications to recipients under the same terms as this license, and make available the source code of your modifications.
+You may not distribute modified versions under different, proprietary, closed-source or commercially restrictive terms.
 
 ## Patent License
-
 The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
 
 ## Noncommercial Purposes
-
 Any noncommercial purpose is a permitted purpose. A commercial purpose is one intended for commercial advantage or monetary compensation. Commercial advantage or monetary compensation includes but is not limited to selling, licensing, or distributing the software as part of a commercial product or service; using the software to provide a commercial service; or using the software in any manner that directly or indirectly generates revenue.
 
 ## Personal Uses
-
 Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
 
 ## Noncommercial Organizations
-
 Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
 
 ## Fair Use
-
 You may have "fair use" rights for the software under the law. These terms do not limit them.
 
 ## No Other Rights
-
 These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else. These terms do not imply any other licenses.
 
 ## Patent Defense
-
 If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
 
 ## Violations
-
 The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice. Otherwise, all your licenses end immediately.
 
 ## No Liability
-
-***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.
 
 ## Definitions
-
 The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
 
 **You** refers to the individual or entity agreeing to these terms.
@@ -98,11 +79,4 @@ The **licensor** is the individual or entity offering these terms, and the **sof
 
 **Modify** means to copy from or adapt all or part of the work in a fashion requiring copyright permission, other than the making of an exact copy. The resulting work is called a modification of the earlier work.
 
-**Copyleft** means the obligation described in the section titled “Copyleft” above.
-
-================================================================================
-许可证官方页面：
-https://polyformproject.org/licenses/noncommercial-copyleft/1.0.0/
-
-本许可证不属于 OSI 批准的开源许可证。本项目属于“源码可见（source-available）”软件，明确禁止商业使用，并要求修改版以相同条款开源。商业使用需另行获得版权持有人的书面授权。
-================================================================================
+**Copyleft Share-Alike** means the obligation described in the section titled “Copyleft Share-Alike” above.
